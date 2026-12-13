@@ -1,1 +1,1 @@
-# Virus-Inform-ticos
+# articulo-tendencias-tic-2026
